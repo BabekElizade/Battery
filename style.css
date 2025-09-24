@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+
+*{
+    font-family: "Ubuntu", sans-serif;
+}
+
+:root{ 
+    padding: 10% 2%;
+    background-color: rgb(0, 0, 0);
+}
+
+body{
+    background: linear-gradient(135deg, rgb(55,55,55), rgb(33,33,33), rgb(11,11,11));
+    width:500px;
+    height: 400px;
+    padding: 40px;
+    align-items: center;
+    justify-self: center;
+    border-radius: 20px;
+    color:white;
+    border: 1px solid white;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.battery-data{
+    font-size: 20px;
+    font-weight:bold;
+    letter-spacing: 1px;
+    text-align:left;
+    display: block;
+    margin-top: 150px;
+    margin-left: 300px;
+    line-height: 0;
+}
+
+.percant{
+    display:block;
+    color:rgba(172, 241, 162, 0.705);
+    font-size: 50px;
+    line-height: 0;
+    text-align: left;
+    position: absolute;
+    margin: 15px 0px;
+}
+
+.Battery{
+    position: absolute;
+    width: 100px;
+    height: 250px;
+    margin: -55px 40px;
+    border: 2px solid rgb(100,100,100);
+    border-radius: 50px;
+    box-shadow: 0 0 30px rgba(255,255,255,0.3) inset;
+
+}
+
+.battery-liquid{
+    position: absolute;
+    width:100%;
+    height:100%;
+    bottom: 0;
+    background-color: white;
+    border-radius: 45px 45px 50px 50px;
+    animation-name:battery-liquid-animation;
+    animation-iteration-count: infinite;
+}
+
+@keyframes battery-liquid-animation{
+    0%{height: 100%;background: rgba(41, 220, 11, 0.7);}
+    10%{height: 90%; border-radius: 17px 17px 50px 50px; background: rgba(62, 209, 11, 0.7);}
+    20%{height: 80%; border-radius: 0px 0px 50px 50px; background: rgba(83, 188, 11, 0.7);}
+    30%{height: 70%; border-radius: 0px 0px 50px 50px; background: rgba(104, 167, 11, 0.7);}
+    40%{height: 60%; border-radius: 0px 0px 50px 50px; background: rgba(125, 146, 11, 0.7);}
+    50%{height: 50%; border-radius: 0px 0px 50px 50px; background: rgba(146, 125, 11, 0.7);}
+    60%{height: 40%; border-radius: 0px 0px 50px 50px; background: rgba(167, 104, 11, 0.7);}
+    70%{height: 30%; border-radius: 0px 0px 50px 50px; background: rgba(188, 83, 11, 0.7);}
+    80%{height: 20%; border-radius: 0px 0px 50px 50px; background: rgba(209, 62, 11, 0.7);}
+    90%{height: 14%; border-radius: 0px 0px 80px 80px; background: rgba(220, 41, 11, 0.7);}
+}
+
+.charging-check i{
+    position: absolute;
+    color:rgb(160, 251, 117);
+    font-size: 25px;
+    margin: 50px 330px
+}
